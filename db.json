@@ -1,0 +1,7 @@
+{
+  "tasks": [
+    {"id": 1, "text": "Изучить REST API", "done": true},
+    {"id": 2, "text": "Настроить сервер", "done": false},
+    {"id": 3, "text": "Проверить запросы", "done": false}
+  ]
+}
